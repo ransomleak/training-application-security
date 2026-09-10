@@ -1,11 +1,26 @@
 # Free Secure Coding & Application Security Training — Open Source SCORM Exercises
 
-**40 free, open-source secure coding exercises** that teach web application security the way developers learn — by exploiting real vulnerabilities like SQL injection, cross-site scripting (XSS), and broken access control, then writing the fix. Interactive SCORM modules covering the OWASP Top 10 for Web, API, Git repository security and much more. Remediation examples in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin.
+**40 free, open-source secure coding exercises** that teach web application security the way developers learn — by exploiting real vulnerabilities like SQL injection, cross-site scripting (XSS), and broken access control, then writing the fix. Interactive SCORM modules covering the OWASP Top 10 for Web Applications, the OWASP API Security Top 10, Git and CI/CD repository security, and more. Remediation examples in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin. **Free for individual developers, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.**
 
-![Hands-on secure coding exercise](/Assets/demo.gif)
+![Free hands-on secure coding training exercise — exploiting and fixing a web application vulnerability](/Assets/demo.gif)
 
 👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live DOM XSS demo](https://ransomleak.com/exercises/dom-xss/)**
 
+---
+
+## Table of Contents
+
+- [Why hands-on secure coding training works better than slides](#why-hands-on-secure-coding-training-works-better-than-slides)
+- [SCORM secure coding training packages, ready for any LMS](#scorm-secure-coding-training-packages-ready-for-any-lms)
+- [License: free secure coding training for individuals, nonprofits, and small business](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business)
+- [Enterprise application security training platform](#enterprise-application-security-training-platform)
+  - [Enterprise Plan](#enterprise-plan)
+  - [Application security training for MSPs & consultancies](#application-security-training-for-msps--consultancies)
+- [Secure coding training topics: full exercise catalog](#secure-coding-training-topics-full-exercise-catalog)
+  - [OWASP Top 10 for Web Applications](#owasp-top-10-for-web-applications)
+  - [OWASP Top 10 for API Security](#owasp-top-10-for-api-security)
+  - [Git & Repository Security](#git--repository-security)
+- [Frequently asked questions about free secure coding training](#frequently-asked-questions-about-free-secure-coding-training)
 
 ---
 
@@ -13,40 +28,63 @@
 
 Reading the OWASP Top 10 once a year and passing a multiple-choice quiz does not prevent web application vulnerabilities in production. Developers need to see what a real exploit does — SQL injection dumping a database, cross-site scripting hijacking a session, broken access control exposing another user's data — and then write the secure code that stops it.
 
-**Every exercise in this library follows a three-phase methodology: exploit, trace, remediate.**
+**Every exercise in this free, open-source secure coding training library follows a three-phase methodology: exploit, trace, remediate.**
 
 You run a hands-on penetration test against an intentionally vulnerable application — SQL injection against a database, XSS that fires in a browser, SSRF that reaches the cloud metadata endpoint — then trace exactly how the vulnerability was introduced and apply secure coding best practices to fix it.
 
 Exercises cover:
 
-- **OWASP Top 10 web application vulnerabilities** — broken access control, injection (SQL injection, command injection), cross-site scripting (DOM XSS, reflected XSS, stored XSS), CSRF, SSRF, directory traversal, security misconfiguration, session fixation, and more.
-- **OWASP API Security Top 10** — broken object-level authorization (BOLA), broken function-level authorization, broken authentication, mass assignment, excessive data exposure, security misconfiguration, insufficient logging and monitoring.
-- **Git & supply chain security** — leaked secrets in commit history, exposed .git directories, CI/CD pipeline attacks, malicious pull requests, branch protection bypass, access token leakage.
-And more!
+- **OWASP Top 10 web application vulnerabilities** — broken access control, injection (SQL injection, command injection), cross-site scripting (DOM XSS, reflected XSS, stored XSS), CSRF, SSRF, directory traversal, security misconfiguration, session fixation, and more
+- **OWASP API Security Top 10** — broken object-level authorization (BOLA), broken function-level authorization, broken authentication, mass assignment, excessive data exposure, security misconfiguration, insufficient logging and monitoring
+- **Git & supply chain security** — leaked secrets in commit history, exposed .git directories, CI/CD pipeline attacks, malicious pull requests, branch protection bypass, access token leakage
+- **Secure remediation in ten languages** — JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin
 
 Every exercise ends with a quiz at a 100% pass threshold. By the time a developer is writing production code, they have already exploited every common web application vulnerability and know the secure coding best practices that prevent it.
 
 ---
 
-## SCORM secure coding packages — ready for your LMS
+## SCORM secure coding training packages, ready for any LMS
 
-Every exercise ships as a **SCORM 1.2 .zip** — import into any LMS (Moodle, SAP SuccessFactors, Cornerstone, TalentLMS, or anything SCORM-compliant), embed into your SDLC training pipeline, or preview on [SCORM Cloud](https://cloud.scorm.com/) before rollout.
+Every exercise ships as a **SCORM 1.2 .zip** — import into any LMS (Moodle, TalentLMS, Docebo, Cornerstone, SAP SuccessFactors, Workday Learning, or anything SCORM-compliant), embed into your secure SDLC or DevSecOps training pipeline, or preview on [SCORM Cloud](https://cloud.scorm.com/) before rollout.
 
-**White-labeled** — no logos, no backlinks, no vendor lock-in. Use them as part of a DevSecOps program, a secure SDLC initiative, or standalone application security training.
-
----
-
-## License
-
-Licensed under `Creative Commons Attribution-NonCommercial 4.0 International`. You may use, adapt, and redistribute with attribution for any non-commercial purpose — internal training, workshops, university courses. Reselling the content as a standalone product is not permitted.
+**White-labeled** — no logos, no backlinks, no attribution required inside the modules, no vendor lock-in. Use them as part of a DevSecOps program, a secure SDLC initiative, developer onboarding, or standalone application security training. Who can use them, and on what terms, is covered in the [license section](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business) below.
 
 ---
 
-## Enterprise application security training
+## License: free secure coding training for individuals, nonprofits, and small business
 
-### For engineering & DevSecOps teams
+This open-source secure coding training library is published under the **RansomLeak Community License** (see [`LICENSE`](LICENSE)). It is **free to use** if you are:
 
-Need secure coding training at scale without running your own LMS? We ship an **[enterprise cloud platform](https://ransomleak.com/features/)** purpose-built for application security training across engineering teams. **[Get in touch](https://ransomleak.com/contact-us/)** to see it in action.
+- **An individual.** A developer learning on your own (students included), or teaching as a freelance security trainer or consultant (workshops included)
+- **A nonprofit or charity.** Free application security training for nonprofits, no strings attached
+- **A small business with fewer than 25 employees.** Count everyone, including contractors and staff of affiliated entities
+
+Under the free license you can import the modules into any LMS, run them for your engineering team, embed them in your own secure SDLC training program, and use them in workshops you deliver. Redistributing or reselling the content as a standalone product is prohibited, and so is delivering it to third-party clients as a service (see [application security training for MSPs & consultancies](#application-security-training-for-msps--consultancies)).
+
+**No training budget?** If you're above 25 employees but don't have budget for secure coding training, **[contact us](https://ransomleak.com/contact-us/)**. We regularly agree individual terms in exchange for co-marketing (a case study, a testimonial, a logo on our site, or a review).
+
+**A university, school, coding bootcamp, or other educational institution?** Institutional use — training staff, faculty, or students at scale — is covered by the [Enterprise Plan](#enterprise-plan) at an **education discount**. **[Contact us](https://ransomleak.com/contact-us/)** with your institution's details for pricing.
+
+**25 or more employees, or need a DPA, a vendor contract, always-current content, or exercises built for your stack?** The **[Enterprise Plan](#enterprise-plan)** is for you. It includes a full commercial license for your headcount plus everything your security and procurement teams will ask for. **[Drop us a line](https://ransomleak.com/contact-us/)** for pricing.
+
+> Earlier releases of this repository were published under CC BY-NC 4.0. Copies obtained under that license remain subject to its terms; everything published from this version onward is under the RansomLeak Community License.
+
+---
+
+## Enterprise application security training platform
+
+### Enterprise Plan
+
+For engineering organizations with 25 or more employees, educational institutions, or any organization that needs more than the free library offers. Beyond the commercial license itself, this is what the Enterprise Plan adds:
+
+- **Licensed for your headcount** — a full commercial license your legal team can sign off on, with clear terms for subsidiaries, contractors, and international offices
+- **Always-current content** — new exercises and updated scenarios (new OWASP releases, freshly disclosed CVE classes, new framework and language remediation examples) ship to Enterprise customers first; the public repository is updated later
+- **Custom exercises for your stack** — vulnerable-app scenarios built around your frameworks, languages, cloud provider, and internal secure coding guidelines, so developers fix code that looks like *their* code
+- **Vendor paperwork done right** — Master Services Agreement, GDPR Article 28 Data Processing Agreement, IP indemnification, and answers to your security questionnaire
+- **Support and SLAs** — a named contact for rollout, LMS troubleshooting, and content questions, with defined response times
+- **Education discount** — universities, colleges, schools, and coding bootcamps get discounted Enterprise pricing for campus-wide secure coding training; [contact us](https://ransomleak.com/contact-us/) with your institution's details
+
+And, if you'd rather skip running your own LMS, our **[enterprise cloud platform for application security training](https://ransomleak.com/features/)** comes with the full exercise library on board:
 
 - **Role-based enrollment** — auto-assign exercises by team, tech stack, or risk level; build custom learning paths that map to your SDLC milestones
 - **Compliance dashboards** — audit-ready completion reports for SOC 2, ISO 27001, PCI DSS, HIPAA, and NIS2; export to PDF, CSV, or schedule recurring deliveries
@@ -54,19 +92,22 @@ Need secure coding training at scale without running your own LMS? We ship an **
 - **SIEM & workflow hooks** — push completion and risk events to Splunk, Sentinel, or QRadar; Slack and Teams notifications on training milestones; full API with webhooks for custom integrations
 - **Bring your own content** — upload internal secure coding guidelines, architecture decision records, or post-mortem walkthroughs alongside the exercise library
 
-### For MSPs & consultancies
+**[Get in touch](https://ransomleak.com/contact-us/)** to see it in action.
 
-Multi-tenant from the ground up — deliver application security training across your entire client portfolio from a single pane:
+### Application security training for MSPs & consultancies
+
+Delivering this content to your clients is not covered by the free license — it requires the MSP Plan. The platform is multi-tenant from the ground up, built for delivering secure coding training across your entire client portfolio from a single pane:
 
 - **Per-client tenants** — isolated environments with per-tenant license management, client branding, and consolidated cross-portfolio reporting
 - **White-label distribution** — your domain, your logo, your client's identity; deliver via hosted tenants or per-client SCORM exports
 - **Compliance evidence** — per-developer completion records for CIS Controls, CMMC 2.0, SOC 2, and the documentation cyber-insurance carriers request at renewal
+- **Everything in the Enterprise Plan** — always-current content, custom exercises, DPA, MSA, indemnification, and support
 
 Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 ---
 
-## Table of Contents
+## Secure coding training topics: full exercise catalog
 
 ### OWASP Top 10 for Web Applications
 
@@ -157,3 +198,47 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 7. [**Malicious Pull Requests**](https://ransomleak.com/exercises/malicious-pull-requests/) — Catch a backdoor hidden inside a friendly test fix by reading the full diff instead of the description, flagging out-of-scope edits to deploy scripts, and hardening review with CODEOWNERS and fork limits.
 
 8. [**CI/CD Secret Exposure**](https://ransomleak.com/exercises/cicd-secret-exposure/) — Lift a deploy key straight out of a public build log by finding the workflow step that echoes a secret, stopping untrusted input from running as shell commands, and pinning actions by commit SHA and rotating the key.
+
+---
+
+## Frequently asked questions about free secure coding training
+
+### Is this secure coding training really free?
+
+Yes. Individual developers, nonprofits, and organizations with fewer than 25 employees can download and use all 40 SCORM exercises free of charge under the [RansomLeak Community License](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business). Larger organizations need the [Enterprise Plan](#enterprise-plan), or can [contact us](https://ransomleak.com/contact-us/) about co-marketing terms if they have no training budget.
+
+### Is there a discount for universities and coding bootcamps?
+
+Yes. Universities, colleges, schools, and bootcamps that want to teach secure coding to students or staff at institutional scale use the [Enterprise Plan](#enterprise-plan) at a discounted education rate, which includes always-current content, a DPA, and support. Individual students and educators learning on their own can use the library free of charge. [Contact us](https://ransomleak.com/contact-us/) for education pricing.
+
+### Does the secure coding training work with my LMS?
+
+Yes. Every exercise is a standard SCORM 1.2 package, so it imports into any SCORM-compliant LMS — Moodle, TalentLMS, Docebo, Cornerstone, SAP SuccessFactors, Workday Learning, and hundreds of others. You can also test any module on [SCORM Cloud](https://cloud.scorm.com/) first.
+
+### Which vulnerabilities and frameworks does the training cover?
+
+The OWASP Top 10 for Web Applications (SQL injection, command injection, DOM/reflected/stored XSS, CSRF, SSRF, directory traversal, XXE, session fixation, privilege escalation, clickjacking, and more), the OWASP API Security Top 10 (BOLA, broken function-level authorization, broken authentication, mass assignment, excessive data exposure, security misconfiguration, unrestricted resource consumption), and Git/CI-CD repository security. See the [full exercise catalog](#secure-coding-training-topics-full-exercise-catalog).
+
+### Which programming languages are the fixes written in?
+
+Remediation examples are provided in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin, so developers see the secure pattern in the language they ship.
+
+### Is this secure coding training suitable for compliance requirements?
+
+The library covers developer security training expectations under PCI DSS Requirement 6, SOC 2, ISO 27001, HIPAA, NIS2, CIS Controls, and CMMC 2.0. Completion records come from your own LMS on the free tier; the [Enterprise Plan](#enterprise-plan) adds audit-ready compliance reporting.
+
+### Can I use this free secure coding training for my clients as an MSP or consultancy?
+
+Not under the free license. MSPs, consultancies, and anyone delivering the content to third-party clients as a service need the [MSP Plan](#application-security-training-for-msps--consultancies).
+
+### Is the content white-labeled?
+
+Yes. The SCORM modules contain no RansomLeak logos, backlinks, or required attribution, so you can present them under your own branding inside your LMS.
+
+### How is this different from other free secure coding training?
+
+Most free secure coding training is slides, videos, or a static OWASP cheat sheet. These are hands-on exercises against intentionally vulnerable applications where developers run the exploit, trace the root cause in the code, and ship the fix — with a 100% quiz threshold at the end of each module.
+
+---
+
+**Topics:** secure coding training · free secure coding training · open source secure coding training · application security training · appsec training · free application security training · secure coding training for developers · developer security training · hands-on secure coding training · interactive secure coding training · OWASP Top 10 training · OWASP API Security Top 10 training · web application security training · API security training · Git security training · CI/CD security training · supply chain security training · DevSecOps training · secure SDLC training · SCORM secure coding training · SCORM training modules · SQL injection training · XSS training · secure coding training for small business · secure coding training for universities · secure coding bootcamp · PCI DSS developer training · secure coding training for MSPs
