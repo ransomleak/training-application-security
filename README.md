@@ -1,5 +1,7 @@
 # Free Secure Coding & Application Security Training — Open Source SCORM Exercises
 
+> **Branding notice:** Due to widespread subversion of the licensing rules, all SCORM packages are now **branded by default**. A white-labeled version can be provided **upon request and in accordance with the [licensing rules](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business)**: email us at [info@ransomleak.com](mailto:info@ransomleak.com).
+
 **40 free, open-source secure coding exercises** that teach web application security the way developers learn — by exploiting real vulnerabilities like SQL injection, cross-site scripting (XSS), and broken access control, then writing the fix. Interactive SCORM modules covering the OWASP Top 10 for Web Applications, the OWASP API Security Top 10, Git and CI/CD repository security, and more. Remediation examples in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin. **Free for individual developers, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.**
 
 ![Free hands-on secure coding training exercise — exploiting and fixing a web application vulnerability](/Assets/demo.gif)
@@ -19,7 +21,13 @@
 - [Secure coding training topics: full exercise catalog](#secure-coding-training-topics-full-exercise-catalog)
   - [OWASP Top 10 for Web Applications](#owasp-top-10-for-web-applications)
   - [OWASP Top 10 for API Security](#owasp-top-10-for-api-security)
+  - [OWASP Mobile Top 10](#owasp-mobile-top-10)
   - [Git & Repository Security](#git--repository-security)
+  - [OWASP Top 10 CI/CD Security Risks](#owasp-top-10-cicd-security-risks)
+  - [Cloud Infrastructure Security](#cloud-infrastructure-security)
+  - [Container & Image Security](#container--image-security)
+  - [OWASP Kubernetes Top Ten](#owasp-kubernetes-top-ten)
+  - [Infrastructure as Code Security](#infrastructure-as-code-security)
 - [Frequently asked questions about free secure coding training](#frequently-asked-questions-about-free-secure-coding-training)
 
 ---
@@ -47,7 +55,7 @@ Every exercise ends with a quiz at a 100% pass threshold. By the time a develope
 
 Every exercise ships as a **SCORM 1.2 .zip** — import into any LMS (Moodle, TalentLMS, Docebo, Cornerstone, SAP SuccessFactors, Workday Learning, or anything SCORM-compliant), embed into your secure SDLC or DevSecOps training pipeline, or preview on [SCORM Cloud](https://cloud.scorm.com/) before rollout.
 
-**White-labeled** — no logos, no backlinks, no attribution required inside the modules, no vendor lock-in. Use them as part of a DevSecOps program, a secure SDLC initiative, developer onboarding, or standalone application security training. Who can use them, and on what terms, is covered in the [license section](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business) below.
+**The content is branded by default. Can be white-labeled upon request.** Reach out to [info@ransomleak.com](mailto:info@ransomleak.com) for more info. No vendor lock-in: use them as part of a DevSecOps program, a secure SDLC initiative, developer onboarding, or standalone application security training. Who can request white-labeled content, and on what terms, is covered in the [license section](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business) below.
 
 ---
 
@@ -58,6 +66,8 @@ This open-source secure coding training library is published under the **RansomL
 - **An individual.** A developer learning on your own (students included), or teaching as a freelance security trainer or consultant (workshops included)
 - **A nonprofit or charity.** Free application security training for nonprofits, no strings attached
 - **A small business with fewer than 25 employees.** Count everyone, including contractors and staff of affiliated entities
+
+**Branding:** the content is branded by default. Eligible users can get a white-labeled version upon request, subject to the terms of this license, by emailing [info@ransomleak.com](mailto:info@ransomleak.com).
 
 Under the free license you can import the modules into any LMS, run them for your engineering team, embed them in your own secure SDLC training program, and use them in workshops you deliver. Redistributing or reselling the content as a standalone product is prohibited, and so is delivering it to third-party clients as a service (see [application security training for MSPs & consultancies](#application-security-training-for-msps--consultancies)).
 
@@ -155,6 +165,14 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 22. [**XXE Injection**](https://ransomleak.com/exercises/xxe/) — Read the password file through an XML upload by submitting a crafted purchase order, resolving an external entity, and disabling entity resolution.
 
+23. [**Weak Password Hashing**](https://ransomleak.com/exercises/weak-password-hashing/) — Crack a stolen password table hashed with a fast algorithm by seeing why MD5 and SHA-1 are wrong for passwords, spotting password reuse from missing per-account salts, and shipping a slow, salted hash such as argon2id, scrypt, or bcrypt.
+
+24. [**Business Logic Workflow Bypass**](https://ransomleak.com/exercises/checkout-workflow-bypass/) — Skip the payment step and ship the order anyway by resending a captured request with one path segment changed, tracing how calling confirm without payment releases the order, and enforcing the missing server-side workflow invariant.
+
+25. [**Insecure Deserialization**](https://ransomleak.com/exercises/insecure-deserialization/) — Run attacker code through an uploaded backup file by crafting a typed entry whose reconstruction executes, tracing how rebuilding an untrusted object leaks the server's secrets file, and treating deserialization as a type-reconstruction bug rather than an input-shape one.
+
+26. [**Fail-Open Error Handling**](https://ransomleak.com/exercises/fail-open-error-handling/) — Make a risk check throw so the refund pays out by sending one malformed field, watching the control fail open instead of refusing, and seeing how an echoed raw exception leaks the internal host and the trigger.
+
 ---
 
 ### OWASP Top 10 for API Security
@@ -181,6 +199,36 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 ---
 
+### OWASP Mobile Top 10
+
+1. [**Improper Credential Usage in Mobile Apps**](https://ransomleak.com/exercises/improper-credential-usage/) — Recover the company's SMS gateway key from every copy of a mobile app by decompiling the build, revoking and rotating the leaked key before touching code, and moving secret-bearing calls behind the app's own authenticated backend.
+
+2. [**Inadequate Mobile Supply Chain Security**](https://ransomleak.com/exercises/inadequate-supply-chain-security/) — Trace an SDK update nobody chose that shipped inside your mobile app by seeing how dynamic version ranges pull in new releases, shipping a build on a known good version, and pinning every dependency with checksum verification in the build.
+
+3. [**Unsigned Over-the-Air Updates**](https://ransomleak.com/exercises/over-the-air-update-integrity/) — Push an unsigned over-the-air update to every user at launch by exploiting an app that trusts its update channel, rolling back to a known good release and rotating the leaked upload key, and enabling code signing verified inside the app.
+
+4. [**Biometric Unlock Without Crypto**](https://ransomleak.com/exercises/biometric-authentication-bypass/) — Force a fingerprint check to say yes without anyone touching the sensor by exploiting a biometric prompt that only returns true or false, revoking sessions on a lost device, and binding biometric unlock to a hardware-backed key that decrypts the session token.
+
+5. [**Insecure Mobile Authentication/Authorization**](https://ransomleak.com/exercises/insecure-authentication-authorization/) — Unlock staff-only features because the API trusted the app's own role check by recognizing client-side feature flags as display choices rather than access control, finding APIs that trust client-sent roles, and disabling the endpoint while reviewing what was done through it.
+
+6. [**Exposed WebView Bridge**](https://ransomleak.com/exercises/webview-javascript-bridge/) — Read a user's session from a help article widget through an exposed WebView bridge by seeing how the bridge gives every script the app's privileges, removing risky content and revoking sessions, and restricting the bridge to the app's own origin.
+
+7. [**Insufficient Input/Output Validation in Mobile Apps**](https://ransomleak.com/exercises/insufficient-input-output-validation/) — Craft a deep link that decides who gets paid without the user seeing it by treating link and intent values as untrusted input, spotting handlers that act without confirmation, and using validated parameters only to pre-fill a screen the user must confirm.
+
+8. [**Insecure Mobile Communication**](https://ransomleak.com/exercises/insecure-communication/) — Read and alter a mobile app's encrypted traffic from the same Wi-Fi by exploiting disabled certificate validation, spotting leftover trust-all certificate and hostname code, and revoking exposed sessions before rolling out the fix.
+
+9. [**Inadequate Mobile Privacy Controls**](https://ransomleak.com/exercises/inadequate-privacy-controls/) — Find users' health data sitting in a third-party crash dashboard by treating logs, crash reports, and analytics events as data stores, restricting access and purging what was collected, and redacting personal fields before anything leaves the device.
+
+10. [**Insufficient Mobile Binary Protections**](https://ransomleak.com/exercises/insufficient-binary-protections/) — Rebuild a mobile app to grant yourself free rewards by decompiling, editing, and repackaging a local decision, pausing the abused feature while reviewing transactions, and requiring platform attestation so the server can reject modified builds.
+
+11. [**Mobile Security Misconfiguration**](https://ransomleak.com/exercises/mobile-security-misconfiguration/) — Launch the debug menu still shipped in a release build by reading the release manifest for debug flags, exported components, and backup settings, exploiting an exported debug screen from outside the app, and revoking exposed credentials before fixing the build.
+
+12. [**Insecure Mobile Data Storage**](https://ransomleak.com/exercises/insecure-data-storage/) — Recover a working session from a second-hand tablet by reading tokens left in plain files and preferences, revoking tokens tied to lost or resold devices, and moving session tokens and keys into the Keychain or Android Keystore.
+
+13. [**Insufficient Cryptography in Mobile Apps**](https://ransomleak.com/exercises/insufficient-cryptography/) — Decrypt every user's backup with the key shared by all copies of the app by extracting the embedded key, spotting weak choices like ECB mode and unauthenticated encryption, and switching to AES-GCM with a fresh nonce and a user-derived key.
+
+---
+
 ### Git & Repository Security
 
 1. [**Secrets in Git History**](https://ransomleak.com/exercises/secrets-in-git-history/) — Recover a live API key from the commit that removed it by walking the history of a cleaned-up config file, replaying a key that was never rotated, and rotating first then scrubbing with git filter-repo.
@@ -198,6 +246,120 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 7. [**Malicious Pull Requests**](https://ransomleak.com/exercises/malicious-pull-requests/) — Catch a backdoor hidden inside a friendly test fix by reading the full diff instead of the description, flagging out-of-scope edits to deploy scripts, and hardening review with CODEOWNERS and fork limits.
 
 8. [**CI/CD Secret Exposure**](https://ransomleak.com/exercises/cicd-secret-exposure/) — Lift a deploy key straight out of a public build log by finding the workflow step that echoes a secret, stopping untrusted input from running as shell commands, and pinning actions by commit SHA and rotating the key.
+
+---
+
+### OWASP Top 10 CI/CD Security Risks
+
+1. [**Insufficient CI/CD Flow Control Mechanisms**](https://ransomleak.com/exercises/out-of-band-deploys/) — Deploy to production without the pipeline's review and scan gates by using a static deploy token from shared repository variables, then binding deployment to a short-lived provenance token tied to a pipeline run and keeping deploy credentials out of the repository.
+
+2. [**Inadequate CI/CD Identity and Access Management**](https://ransomleak.com/exercises/orphaned-machine-identities/) — Use a CI token that outlived the contractor who created it by exploiting offboarding that removes people but not their machine identities, seeing how static tokens bypass the directory, and replacing them with short-lived federated tokens with named owners.
+
+3. [**Dependency Chain Abuse**](https://ransomleak.com/exercises/dependency-confusion/) — Hijack a build with a public package that uses your internal package's exact name by publishing a higher version that wins resolution, watching its install script run in the pipeline, and resolving every package from a single vetted internal mirror.
+
+4. [**Poisoned Pipeline Execution**](https://ransomleak.com/exercises/indirect-pipeline-execution/) — Run attacker code through a lint config in a pull request without touching the workflow by seeing how pipelines execute repository-controlled files, spotting why a one-line config change is invisible in the diff, and giving untrusted pull-request jobs no secrets.
+
+5. [**Insufficient Pipeline-Based Access Controls**](https://ransomleak.com/exercises/repo-wide-secret-scope/) — Lift a production credential from a stranger's pull request job by exploiting a repository-wide secret every job can read, recognizing it as a scope problem rather than an execution one, and moving the credential into a protected environment for approved deploy jobs only.
+
+6. [**Insufficient CI/CD Credential Hygiene**](https://ransomleak.com/exercises/credential-rotation-debt/) — Map the blast radius of one CI key used everywhere by seeing how shared credentials accumulate rotation debt, compromising a low-value repository that holds a high-value key, and building an inventory that maps each credential to its consumers and an owner.
+
+7. [**Insecure CI/CD System Configuration**](https://ransomleak.com/exercises/non-ephemeral-runners/) — Steal what one CI job left on a self-hosted runner's disk for the next by chaining a fork pull-request job with a release job on the same machine, then making runners ephemeral and keeping fork pull requests off self-hosted runners.
+
+8. [**Ungoverned Usage of Third-Party Services**](https://ransomleak.com/exercises/ungoverned-ci-integrations/) — Find a two-year-old trial integration that still reads every private repository by seeing how authorized apps keep permissions until removed, tracing vendor breach exposure through org-wide grants, and keeping an inventory with owners, review dates, and least-privilege scopes.
+
+9. [**Improper Artifact Integrity Validation**](https://ransomleak.com/exercises/artifact-provenance/) — Ship a different artifact than the one that was built and tested by swapping an object in a writable store that deploys fetch by name, then signing artifacts at build, verifying them at deploy, and deploying by exact digest.
+
+10. [**Insufficient CI/CD Logging and Visibility**](https://ransomleak.com/exercises/pipeline-audit-gaps/) — Reconstruct an intrusion through a pipeline that logged almost nothing by seeing why CI is often the least observed system, recording who triggered each run with which credential, and linking every deployed artifact to its run and commit.
+
+---
+
+### Cloud Infrastructure Security
+
+1. [**Audit Logging Gaps**](https://ransomleak.com/exercises/cloud-audit-logging-gaps/) — Reconstruct a cloud intrusion the logs never recorded by finding the regions a regional trail misses, shipping logs out of the compromised account so they cannot be deleted, and turning on integrity validation to prove a log was not edited.
+
+2. [**Cloud Network Exposure**](https://ransomleak.com/exercises/cloud-network-exposure/) — Connect straight to a database through a port open to the internet by bypassing every control the application would have applied, scoping security group rules to known ranges, and rotating the credential that crossed the untrusted path.
+
+3. [**Instance Metadata Abuse**](https://ransomleak.com/exercises/instance-metadata-abuse/) — Steal cloud role credentials through SSRF and a token-less metadata endpoint by forging a request from inside the instance, pivoting to the control plane, and requiring IMDSv2 session tokens so a single forged request is no longer enough.
+
+4. [**Long-Lived Access Keys**](https://ransomleak.com/exercises/long-lived-access-keys/) — Abuse a static cloud access key that leaked from a pipeline and never expired by seeing why exposure lasts until someone notices, tracing the key past the person who created it, and replacing it with federated short-lived credentials per run.
+
+5. [**Multi-Account Boundaries**](https://ransomleak.com/exercises/multi-account-boundaries/) — Cross from the weakest cloud account into the strongest by exploiting a trust policy that names a whole account, separating a role's permissions policy from its trust policy, and scoping cross-account trust so an account boundary actually contains a compromise.
+
+6. [**Over-Permissive IAM**](https://ransomleak.com/exercises/over-permissive-iam/) — Turn a wildcard IAM policy with a boring name into admin access by reading what the policy really grants, escalating through role-passing without holding the privileged permission directly, and replacing wildcards with enumerated actions on named resources.
+
+7. [**Public Storage Buckets**](https://ransomleak.com/exercises/public-storage-buckets/) — Download a full customer export from a bucket open to anonymous read by guessing its name as scanners do, seeing why one unthrottled request is a complete breach, and turning on block-public-access for the bucket and the whole account.
+
+8. [**Serverless Over-Privilege**](https://ransomleak.com/exercises/serverless-over-privilege/) — Turn code execution in a serverless function into immediate cloud access by using its ambient credentials, reading secrets from environment variables in the function configuration, and closing the unauthenticated function URL that made it internet-reachable.
+
+9. [**Subdomain Takeover**](https://ransomleak.com/exercises/subdomain-takeover/) — Claim a company subdomain whose DNS record outlived its cloud resource by serving attacker content on the real domain with no lookalike signals, and fixing the decommissioning process so DNS records are removed along with resources.
+
+---
+
+### Container & Image Security
+
+1. [**Container Network Exposure**](https://ransomleak.com/exercises/container-network-exposure/) — Reach a database on the internet through one published container port by seeing how -p binds to every host interface, tracing the exposure back to its Compose port mapping, and explaining why ufw does not block ports Docker publishes.
+
+2. [**Container Registry Exposure**](https://ransomleak.com/exercises/container-registry-exposure/) — Pull private source from a registry, then push a poisoned image back under the same tag, by exploiting anonymous pull and push, tracing the bad deployment to the rebuilt image, and requiring authentication to pull with push scoped per pipeline.
+
+3. [**Exposed Docker Daemon**](https://ransomleak.com/exercises/exposed-docker-daemon/) — Take remote root through a Docker daemon listening on tcp://0.0.0.0:2375 by recognizing the Docker API as root-equivalent with no authentication, bind-mounting the host root into a container, and reading the production environment file through it.
+
+4. [**Malicious Base Images**](https://ransomleak.com/exercises/malicious-base-images/) — Trace a cryptomining alert to a base image one character off the real namespace by spotting lookalike registry names, treating every FROM line as a trust decision, and following the layer build history back to the hostile image.
+
+5. [**Minimal Container Images**](https://ransomleak.com/exercises/minimal-container-images/) — Use the curl shipped in a runtime image to read instance role credentials by seeing how shells and network tools become attacker toolkits, tracing one application flaw to credential theft, and configuring a multi-stage build that ships only the compiled artifact.
+
+6. [**Privileged Containers**](https://ransomleak.com/exercises/privileged-containers/) — Escape a privileged container to the host by reading its full capability set from the process status file, listing the host filesystem through a bind mount, and stealing the host's root SSH key, then seeing why container isolation is not a boundary.
+
+7. [**Secrets in Image Layers**](https://ransomleak.com/exercises/secrets-in-image-layers/) — Recover a token deleted in a later RUN step from an image's layers by seeing why layers are append-only, printing untruncated layer commands from the history, and revoking the credential before rebuilding the image without it.
+
+8. [**Vulnerable Base Images**](https://ransomleak.com/exercises/vulnerable-base-images/) — Turn a libwebp CVE in an unreviewed base image into remote code execution by seeing how a floating tag changes the OS layer silently, scanning the deployed image for known vulnerabilities, and fixing it with a base-image change rather than a dependency bump.
+
+---
+
+### OWASP Kubernetes Top Ten
+
+1. [**Insecure Kubernetes Workload Configurations**](https://ransomleak.com/exercises/privileged-pods/) — Open up a whole node from one privileged pod by exploiting privileged mode and hostPath mounts, harvesting the Secrets of every pod scheduled there, and writing a restricted security context that runs as non-root with no escalation and all capabilities dropped.
+
+2. [**Overly Permissive Kubernetes Authorization**](https://ransomleak.com/exercises/rbac-over-permission/) — Read payroll data through a "temporary" cluster-admin binding by telling a namespaced RoleBinding from a ClusterRoleBinding, reading kubectl auth can-i --list output for wildcard access, and removing old grants since RBAC permissions only add.
+
+3. [**Kubernetes Secrets Management Failures**](https://ransomleak.com/exercises/kubernetes-secrets-exposure/) — Lift a locked-down Secret's value from a crash log by seeing why base64 encoding offers no confidentiality, tracing how Secrets passed as environment variables leak into logs, and mounting Secrets as read-only files with KMS encryption at rest.
+
+4. [**Lack of Cluster Level Policy Enforcement**](https://ransomleak.com/exercises/admission-control-gaps/) — Get a different image into production just by moving a tag by exploiting mutable image tags, finding the digest each pod actually runs from its container status, and pinning workloads by digest enforced with a ValidatingAdmissionPolicy.
+
+5. [**Missing Kubernetes Network Segmentation**](https://ransomleak.com/exercises/flat-pod-networking/) — Reach every internal service from one compromised web pod by exploiting unrestricted pod-to-pod traffic, spotting an empty ingress rule that allows everything, and applying a default-deny NetworkPolicy with narrow per-service allow rules.
+
+6. [**Overly Exposed Kubernetes Components**](https://ransomleak.com/exercises/exposed-cluster-components/) — Query a Kubernetes cluster with no credential at all by exploiting anonymous authentication mapped to system:anonymous, finding and removing role bindings granted to unauthenticated identities, and disabling anonymous auth on the API server.
+
+7. [**Misconfigured and Vulnerable Cluster Components**](https://ransomleak.com/exercises/vulnerable-cluster-components/) — Get into a cluster through a kubelet left open behind a locked API server by treating the kubelet as a separately secured API, closing the read-only port with webhook authentication and authorization, and pulling credentials out of pod specs.
+
+8. [**Cluster-to-Cloud Lateral Movement**](https://ransomleak.com/exercises/cluster-to-cloud-escape/) — Take a node's cloud identity from a pod and walk out of the cluster by reaching the instance metadata service, setting the metadata hop limit so responses stop at the node, and moving workload permissions to an IRSA role scoped to one ServiceAccount.
+
+9. [**Broken Authentication in Kubernetes**](https://ransomleak.com/exercises/serviceaccount-token-abuse/) — Use the API token auto-mounted into a pod that never calls the API by exploiting default ServiceAccount token mounting, spotting ServiceAccounts bound to broad roles like edit or admin, and disabling auto-mount where it is not needed.
+
+10. [**Inadequate Kubernetes Logging and Monitoring**](https://ransomleak.com/exercises/cluster-audit-gaps/) — Find out why a cryptominer ran in a cluster for weeks unnoticed by seeing that Kubernetes writes no audit log without a policy, writing an audit policy for workload changes and sensitive reads, and adding detection rules that turn audit events into alerts.
+
+11. [**Outdated and Vulnerable Cluster Add-ons**](https://ransomleak.com/exercises/outdated-cluster-addons/) — Read every Secret in a cluster through an ingress controller nobody upgraded by treating add-ons as internet-facing software with their own CVEs, inventorying add-on versions against supported releases, and scoping component permissions to shrink the blast radius.
+
+12. [**Exposed etcd Backups**](https://ransomleak.com/exercises/etcd-backup-exposure/) — Read every Secret in a cluster from one exposed etcd snapshot by bypassing RBAC, audit, and the API server entirely, then enabling encryption at rest so snapshots contain only ciphertext.
+
+13. [**Unsigned Container Images**](https://ransomleak.com/exercises/cluster-image-provenance/) — Slip an unsigned base image past every pipeline gate by seeing why scans do not prove provenance, verifying image signatures with cosign against a known key, and enforcing signature verification at admission with a ClusterImagePolicy.
+
+---
+
+### Infrastructure as Code Security
+
+1. [**Policy-as-Code Gate**](https://ransomleak.com/exercises/policy-as-code-gate/) — Turn an advisory policy-as-code check into a gate nobody can bypass by seeing why an ignored verdict protects nothing, switching the ruleset to enforce with an empty bypass list, and removing the standing admin bypass that exempts the accounts most worth protecting.
+
+2. [**Secrets in Terraform State**](https://ransomleak.com/exercises/terraform-state-secrets/) — Read a password from Terraform state that appears in no .tf file by seeing how state records every managed attribute, treating a readable state backend as a credential store, and keeping secrets out of state with write-only arguments and ephemeral values.
+
+3. [**Terraform Blast Radius**](https://ransomleak.com/exercises/terraform-blast-radius/) — Watch a Terraform rename plan a destroy that the apply runs by seeing how resources bind to their names without a moved block, splitting a monolithic stack and its account-wide apply role, and adding prevent_destroy and deletion protection to stateful resources.
+
+4. [**Terraform Drift**](https://ransomleak.com/exercises/terraform-drift/) — Find out why a port closed in the console reopened on the next apply by seeing how Terraform reverts drift to what the code declares, moving the fix into code where the pipeline reads it, and proving a network fix with a timed-out connection.
+
+5. [**Terraform Plan Leaks**](https://ransomleak.com/exercises/terraform-plan-leaks/) — Find a database password printed by terraform plan in a public pull request comment by seeing how plans render real attribute values, marking variables and outputs as sensitive, and protecting the state backend where the value still lives.
+
+6. [**Untrusted Terraform Modules**](https://ransomleak.com/exercises/untrusted-terraform-modules/) — Get new code into infrastructure through a Terraform module pinned to a branch by treating module sources as dependencies that run with your credentials, exploiting branch pins that pull new commits on apply, and pinning by commit SHA or vendoring critical modules.
+
+7. [**Untrusted Terraform Plan**](https://ransomleak.com/exercises/untrusted-terraform-plan/) — Steal CI's cloud credentials just by getting terraform plan to run on a pull request by using external data sources that execute during planning, seeing why plan is not read-only, and planning fork pull requests with no real credentials.
 
 ---
 
@@ -231,9 +393,9 @@ The library covers developer security training expectations under PCI DSS Requir
 
 Not under the free license. MSPs, consultancies, and anyone delivering the content to third-party clients as a service need the [MSP Plan](#application-security-training-for-msps--consultancies).
 
-### Is the content white-labeled?
+### How do I get a white-labeled version?
 
-Yes. The SCORM modules contain no RansomLeak logos, backlinks, or required attribution, so you can present them under your own branding inside your LMS.
+The content is branded by default. It can be white-labeled upon request, in accordance with the [licensing rules](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business). Email [info@ransomleak.com](mailto:info@ransomleak.com) to request it.
 
 ### How is this different from other free secure coding training?
 
