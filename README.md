@@ -6,7 +6,7 @@
 
 ![Free hands-on secure coding training exercise — exploiting and fixing a web application vulnerability](/Assets/demo.gif)
 
-👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live DOM XSS demo](https://ransomleak.com/exercises/dom-xss/)**
+👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live DOM XSS demo](https://ransomleak.com/exercises/dom-xss/)** &nbsp;|&nbsp; 🛠️ **[Build Custom Exercises](https://ransomleak.com/exercise-builder/)**
 
 ---
 
@@ -14,6 +14,7 @@
 
 - [Why hands-on secure coding training works better than slides](#why-hands-on-secure-coding-training-works-better-than-slides)
 - [SCORM secure coding training packages, ready for any LMS](#scorm-secure-coding-training-packages-ready-for-any-lms)
+- [Build custom secure coding scenarios with the Exercise Builder](#build-custom-secure-coding-scenarios-with-the-exercise-builder)
 - [License: free secure coding training for individuals, nonprofits, and small business](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business)
 - [Enterprise application security training platform](#enterprise-application-security-training-platform)
   - [Enterprise Plan](#enterprise-plan)
@@ -58,6 +59,14 @@ Every exercise ends with a quiz at a 100% pass threshold. By the time a develope
 Every exercise ships as a **SCORM 1.2 .zip** — import into any LMS (Moodle, TalentLMS, Docebo, Cornerstone, SAP SuccessFactors, Workday Learning, or anything SCORM-compliant), embed into your secure SDLC or DevSecOps training pipeline, or preview on [SCORM Cloud](https://cloud.scorm.com/) before rollout.
 
 **The content is branded by default. Can be white-labeled upon request.** Reach out to [info@ransomleak.com](mailto:info@ransomleak.com) for more info. No vendor lock-in: use them as part of a DevSecOps program, a secure SDLC initiative, developer onboarding, or standalone application security training. Who can request white-labeled content, and on what terms, is covered in the [license section](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business) below.
+
+---
+
+## Build custom secure coding scenarios with the Exercise Builder
+
+Need an exercise built around your own stack, services, and policies? The [RansomLeak Exercise Builder](https://ransomleak.com/exercise-builder/) turns a written brief into a playable security exercise, including 2D screens for secure coding and cloud consoles. You approve the outline before anything is built, review the draft in the real player, and brand it with your name, logo, colors, and domains.
+
+**Want custom scenarios for your team?** Reach out at [info@ransomleak.com](mailto:info@ransomleak.com) and we will build them with you.
 
 ---
 
