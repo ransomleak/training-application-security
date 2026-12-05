@@ -2,7 +2,7 @@
 
 > **Branding notice:** Due to widespread subversion of the licensing rules, all SCORM packages are now **branded by default**. A white-labeled version can be provided **upon request and in accordance with the [licensing rules](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business)**: email us at [info@ransomleak.com](mailto:info@ransomleak.com).
 
-**40 free, open-source secure coding exercises** that teach web application security the way developers learn — by exploiting real vulnerabilities like SQL injection, cross-site scripting (XSS), and broken access control, then writing the fix. Interactive SCORM modules covering the OWASP Top 10 for Web Applications, the OWASP API Security Top 10, Git and CI/CD repository security, and more. Remediation examples in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin. **Free for individual developers, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.**
+**100+ free, open-source secure coding exercises** that teach web application security the way developers learn — by exploiting real vulnerabilities like SQL injection, cross-site scripting (XSS), and broken access control, then writing the fix. Interactive SCORM modules covering the OWASP Top 10 for Web Applications, the OWASP API Security Top 10, the OWASP Mobile Top 10, Git and CI/CD security, and cloud, container, Kubernetes, and infrastructure as code security. Remediation examples in JavaScript, TypeScript, Java, C#, Python, Scala, PHP, Ruby, Go, and Kotlin. **Free for individual developers, nonprofits, and small businesses with fewer than 25 employees. Discounted Enterprise pricing for universities and educational institutions.**
 
 ![Free hands-on secure coding training exercise — exploiting and fixing a web application vulnerability](/Assets/demo.gif)
 
@@ -31,6 +31,8 @@
 - [Frequently asked questions about free secure coding training](#frequently-asked-questions-about-free-secure-coding-training)
 
 ---
+
+![Free open-source secure coding training library: 100+ hands-on exercises where you exploit a vulnerable app from the attacker's room, trace the flaw to its line of code, and ship the fix in 10 programming languages](Assets/secure-coding-training-library-banner.jpg)
 
 ## Why hands-on secure coding training works better than slides
 
@@ -119,6 +121,8 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 ## Secure coding training topics: full exercise catalog
 
+![OWASP Top 10 for Web Applications training: attacker's room and home office showing a SQL injection payload and its parameterized query fix](Assets/owasp-top-10-for-web-applications-training.jpg)
+
 ### OWASP Top 10 for Web Applications
 
 1. [**Clickjacking**](https://ransomleak.com/exercises/clickjacking/) — Steal a click on a bank approval button by overlaying a transparent iframe, capturing a real approval, and shipping CSP frame-ancestors.
@@ -173,7 +177,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 26. [**Fail-Open Error Handling**](https://ransomleak.com/exercises/fail-open-error-handling/) — Make a risk check throw so the refund pays out by sending one malformed field, watching the control fail open instead of refusing, and seeing how an echoed raw exception leaks the internal host and the trigger.
 
----
+![](Assets/divider.png)
+
+![OWASP API Security Top 10 training: attacker's desk exploiting broken object level authorization (BOLA) and a forgotten old API version](Assets/owasp-top-10-for-api-security-training.jpg)
 
 ### OWASP Top 10 for API Security
 
@@ -197,7 +203,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 10. [**Unrestricted Resource Consumption**](https://ransomleak.com/exercises/unrestricted-resource-consumption/) — Scrape a catalog with one oversized request by setting page size from the request, pulling 250,000 records at once, and capping page size server-side.
 
----
+![](Assets/divider.png)
+
+![OWASP Mobile Top 10 training: café scene with a mobile app token stored in plain text and an attacker on the same Wi-Fi](Assets/owasp-mobile-top-10-training.jpg)
 
 ### OWASP Mobile Top 10
 
@@ -227,7 +235,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 13. [**Insufficient Cryptography in Mobile Apps**](https://ransomleak.com/exercises/insufficient-cryptography/) — Decrypt every user's backup with the key shared by all copies of the app by extracting the embedded key, spotting weak choices like ECB mode and unauthenticated encryption, and switching to AES-GCM with a fresh nonce and a user-derived key.
 
----
+![](Assets/divider.png)
+
+![Git and repository security training: office scene with an API key left in Git commit history and a malicious pull request](Assets/git-repository-security-training.jpg)
 
 ### Git & Repository Security
 
@@ -247,7 +257,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 8. [**CI/CD Secret Exposure**](https://ransomleak.com/exercises/cicd-secret-exposure/) — Lift a deploy key straight out of a public build log by finding the workflow step that echoes a secret, stopping untrusted input from running as shell commands, and pinning actions by commit SHA and rotating the key.
 
----
+![](Assets/divider.png)
+
+![OWASP Top 10 CI/CD Security Risks training: operations room with poisoned pipeline execution and a deploy with no approval step](Assets/owasp-top-10-ci-cd-security-risks-training.jpg)
 
 ### OWASP Top 10 CI/CD Security Risks
 
@@ -271,7 +283,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 10. [**Insufficient CI/CD Logging and Visibility**](https://ransomleak.com/exercises/pipeline-audit-gaps/) — Reconstruct an intrusion through a pipeline that logged almost nothing by seeing why CI is often the least observed system, recording who triggered each run with which credential, and linking every deployed artifact to its run and commit.
 
----
+![](Assets/divider.png)
+
+![Cloud infrastructure security training: office scene with a public storage bucket and a cloud access key that never expires](Assets/cloud-infrastructure-security-training.jpg)
 
 ### Cloud Infrastructure Security
 
@@ -293,7 +307,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 9. [**Subdomain Takeover**](https://ransomleak.com/exercises/subdomain-takeover/) — Claim a company subdomain whose DNS record outlived its cloud resource by serving attacker content on the real domain with no lookalike signals, and fixing the decommissioning process so DNS records are removed along with resources.
 
----
+![](Assets/divider.png)
+
+![Container and image security training: lab scene with secrets baked into image layers and an untrusted base image](Assets/container-image-security-training.jpg)
 
 ### Container & Image Security
 
@@ -313,7 +329,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 8. [**Vulnerable Base Images**](https://ransomleak.com/exercises/vulnerable-base-images/) — Turn a libwebp CVE in an unreviewed base image into remote code execution by seeing how a floating tag changes the OS layer silently, scanning the deployed image for known vulnerabilities, and fixing it with a base-image change rather than a dependency bump.
 
----
+![](Assets/divider.png)
+
+![OWASP Kubernetes Top Ten training: control room with a privileged pod running without policy and an etcd backup anyone can read](Assets/owasp-kubernetes-top-ten-training.jpg)
 
 ### OWASP Kubernetes Top Ten
 
@@ -343,7 +361,9 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 13. [**Unsigned Container Images**](https://ransomleak.com/exercises/cluster-image-provenance/) — Slip an unsigned base image past every pipeline gate by seeing why scans do not prove provenance, verifying image signatures with cosign against a known key, and enforcing signature verification at admission with a ClusterImagePolicy.
 
----
+![](Assets/divider.png)
+
+![Infrastructure as code security training: meeting room where a Terraform plan is applied without review and state files leak secrets](Assets/infrastructure-as-code-security-training.jpg)
 
 ### Infrastructure as Code Security
 
@@ -361,13 +381,13 @@ Interested? **[Reach out to us](https://ransomleak.com/contact-us/)**
 
 7. [**Untrusted Terraform Plan**](https://ransomleak.com/exercises/untrusted-terraform-plan/) — Steal CI's cloud credentials just by getting terraform plan to run on a pull request by using external data sources that execute during planning, seeing why plan is not read-only, and planning fork pull requests with no real credentials.
 
----
+![](Assets/divider.png)
 
 ## Frequently asked questions about free secure coding training
 
 ### Is this secure coding training really free?
 
-Yes. Individual developers, nonprofits, and organizations with fewer than 25 employees can download and use all 40 SCORM exercises free of charge under the [RansomLeak Community License](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business). Larger organizations need the [Enterprise Plan](#enterprise-plan), or can [contact us](https://ransomleak.com/contact-us/) about co-marketing terms if they have no training budget.
+Yes. Individual developers, nonprofits, and organizations with fewer than 25 employees can download and use all 100+ SCORM exercises free of charge under the [RansomLeak Community License](#license-free-secure-coding-training-for-individuals-nonprofits-and-small-business). Larger organizations need the [Enterprise Plan](#enterprise-plan), or can [contact us](https://ransomleak.com/contact-us/) about co-marketing terms if they have no training budget.
 
 ### Is there a discount for universities and coding bootcamps?
 
@@ -379,7 +399,7 @@ Yes. Every exercise is a standard SCORM 1.2 package, so it imports into any SCOR
 
 ### Which vulnerabilities and frameworks does the training cover?
 
-The OWASP Top 10 for Web Applications (SQL injection, command injection, DOM/reflected/stored XSS, CSRF, SSRF, directory traversal, XXE, session fixation, privilege escalation, clickjacking, and more), the OWASP API Security Top 10 (BOLA, broken function-level authorization, broken authentication, mass assignment, excessive data exposure, security misconfiguration, unrestricted resource consumption), and Git/CI-CD repository security. See the [full exercise catalog](#secure-coding-training-topics-full-exercise-catalog).
+The OWASP Top 10 for Web Applications (SQL injection, command injection, DOM/reflected/stored XSS, CSRF, SSRF, directory traversal, XXE, session fixation, privilege escalation, clickjacking, and more), the OWASP API Security Top 10 (BOLA, broken function-level authorization, broken authentication, mass assignment, excessive data exposure, security misconfiguration, unrestricted resource consumption), the OWASP Mobile Top 10 (insecure data storage, weak cryptography, exposed WebView bridges, unsigned updates), Git and repository security, the OWASP Top 10 CI/CD Security Risks (poisoned pipeline execution, dependency chain abuse, credential hygiene), cloud infrastructure security (over-permissive IAM, instance metadata abuse, public storage buckets, subdomain takeover), container and image security, the OWASP Kubernetes Top Ten, and infrastructure as code security (secrets in Terraform state, untrusted modules, drift). See the [full exercise catalog](#secure-coding-training-topics-full-exercise-catalog).
 
 ### Which programming languages are the fixes written in?
 
@@ -401,6 +421,6 @@ The content is branded by default. It can be white-labeled upon request, in acco
 
 Most free secure coding training is slides, videos, or a static OWASP cheat sheet. These are hands-on exercises against intentionally vulnerable applications where developers run the exploit, trace the root cause in the code, and ship the fix — with a 100% quiz threshold at the end of each module.
 
----
+![](Assets/divider.png)
 
 **Topics:** secure coding training · free secure coding training · open source secure coding training · application security training · appsec training · free application security training · secure coding training for developers · developer security training · hands-on secure coding training · interactive secure coding training · OWASP Top 10 training · OWASP API Security Top 10 training · web application security training · API security training · Git security training · CI/CD security training · supply chain security training · DevSecOps training · secure SDLC training · SCORM secure coding training · SCORM training modules · SQL injection training · XSS training · secure coding training for small business · secure coding training for universities · secure coding bootcamp · PCI DSS developer training · secure coding training for MSPs
