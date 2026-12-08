@@ -8,6 +8,8 @@
 
 👥 **[Talk to the Founders](https://ransomleak.com/contact-us/)**  &nbsp;|&nbsp; 🔗 **[Browse the Full Library](https://ransomleak.com/learning)** &nbsp;|&nbsp; 🎮 **[Try a live DOM XSS demo](https://ransomleak.com/exercises/dom-xss/)** &nbsp;|&nbsp; 🛠️ **[Build Custom Exercises](https://ransomleak.com/exercise-builder/)**
 
+> 🎓 **Want a certificate?** The exercises are also playable for free in your browser at **[ransomleak.com/learning](https://ransomleak.com/learning)**, no account needed. Or sign up on that page to get free access to our LMS, track your progress, and earn a certificate for the exercises you complete.
+
 ---
 
 ## Table of Contents
